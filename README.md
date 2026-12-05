@@ -1,27 +1,34 @@
-# Calculadora de Costes de Tokens de IA (2026)
+# Suite de Herramientas Gratuitas de IA (Diciembre 2026) — EverywhereIA
 
-Herramienta interactiva y ligera en JavaScript para estimar y comparar el gasto mensual en APIs de Inteligencia Artificial frente a tarifas planas como ChatGPT Plus.
+Suite open-source y ligera en HTML/JavaScript puro (sin registro ni backend) para calcular costes reales de APIs de IA, generar archivos `llms.txt` (GEO), calcular requisitos de VRAM para Ollama y comprobar el cumplimiento del AI Act y VeriFactu en España.
 
-## Demostracion en Produccion
-Puedes probar la version interactiva en vivo aqui:
-[Calculadora de Coste de IA en EverywhereIA](https://everywhereia.com/herramientas/calculadora-coste-ia.html)
+## 🚀 Demos en Vivo (Sin Registro)
+- **Hub Completo (4 Herramientas):** [https://everywhereia.com/herramientas/](https://everywhereia.com/herramientas/)
+- **Calculadora de Costes API IA en Euros (Dic 2026):** [https://everywhereia.com/herramientas/calculadora-coste-ia.html](https://everywhereia.com/herramientas/calculadora-coste-ia.html)
+- **Generador y Validador de `llms.txt` (llmstxt.org):** [https://everywhereia.com/herramientas/generador-llms-txt.html](https://everywhereia.com/herramientas/generador-llms-txt.html)
+- **Calculadora de VRAM / GPU para IA Local (Ollama):** [https://everywhereia.com/herramientas/calculadora-vram-ia-local.html](https://everywhereia.com/herramientas/calculadora-vram-ia-local.html)
+- **Test de Cumplimiento AI Act & VeriFactu 2026–2028 (España):** [https://everywhereia.com/herramientas/test-ai-act-verifactu.html](https://everywhereia.com/herramientas/test-ai-act-verifactu.html)
 
-## Modelos Comparados
-- **ChatGPT Plus:** 22,50 EUR/mes (tarifa fija de referencia)
-- **DeepSeek R1:** .55 in / .19 out por millon de tokens
-- **OpenAI o3-mini:** .10 in / .40 out por millon de tokens
-- **Claude 3.7 Sonnet:** .00 in / .00 out por millon de tokens
-- **Google Gemini 2.0 Flash:** .10 in / .40 out por millon de tokens
-- **OpenAI GPT-4o Mini:** .15 in / .60 out por millon de tokens
-- **Claude 3.5 Haiku:** .80 in / .00 out por millon de tokens
-- **DeepSeek V3:** .27 in / .10 out por millon de tokens
-- **Mistral Large 2:** .00 in / .00 out por millon de tokens
-- **Ollama:** Ejecucion local en hardware propio (consumo electrico)
+## 📊 Tarifas API Verificadas (Diciembre 2026 · USD por 1M de tokens)
+| Modelo | Entrada | Caché Lectura | Salida |
+| :--- | :---: | :---: | :---: |
+| **OpenAI GPT-6 Luna** | $0.10 | $0.01 | $0.50 |
+| **Anthropic Claude Haiku 5.5** | $0.10 | $0.01 | $0.50 |
+| **Google Gemini 2.5 Flash-Lite** | $0.10 | Batch -50% | $0.40 |
+| **DeepSeek V4.1 Flash (Off-Peak)** | $0.15 | $0.003 | $0.60 |
+| **DeepSeek V4 Pro (Off-Peak)** | $0.66 | $0.022 | $1.98 |
+| **Google Gemini 4 Hydrogen** | $1.50 | $0.075 | $7.50 |
+| **OpenAI GPT-6.2 Sol** | $2.00 | $0.10 | $10.00 |
+| **Anthropic Claude Sonnet 5.5** | $2.00 | $0.10 | $10.00 |
+| **Google Gemini 4 Neon** | $3.00 | $0.15 | $15.00 |
+| **Claude Opus 5.5 / Gemini 4 Carbon** | $4.00 | $0.20 | $20.00 |
+| **GPT-6.2 Astra / Claude Fable 5.2** | $8.00 | $0.40 / $0.20 | $40.00 |
+| **Ollama Local (Qwen 3.8-27B / Llama 4)** | 0,00 € | Local | 0,00 € |
 
-## Caracteristicas
-- Cero dependencias externas complejas.
-- Totalmente ejecutado en el navegador del usuario.
-- No almacena datos personales ni requiere claves API privadas.
+## 📚 Guías Técnicas Relacionadas
+- [Kimi K3.1 Pro vs DeepSeek V4 Pro vs Qwen 3.8 (Open-Weight Dic 2026)](https://everywhereia.com/modelos-ia/kimi-k3-1-vs-deepseek-v4-vs-qwen-3-8-open-weight.html)
+- [Guía Práctica de GEO y `llms.txt` para Motores de IA](https://everywhereia.com/prompts-rag/guia-geo-llms-txt-motores-ia-empresas.html)
+- [RAG Híbrido (BM25 + Vectores): Conecta la IA a tus PDFs](https://everywhereia.com/prompts-rag/rag-hibrido-bm25-vectores.html)
 
 ## Licencia
-Codigo abierto bajo licencia MIT.
+Código abierto bajo licencia MIT · Mantenido por [EverywhereIA](https://everywhereia.com/).
