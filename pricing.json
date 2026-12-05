@@ -1,102 +1,145 @@
 {
-  "updated": "2026-03",
+  "updated": "2026-12-05",
   "currency_reference": "USD / EUR (0.93)",
+  "source": "https://everywhereia.com/herramientas/calculadora-coste-ia.html",
   "models": [
     {
       "id": "chatgpt-plus",
-      "name": "ChatGPT Plus",
+      "name": "ChatGPT Plus (Tarifa Fija)",
       "provider": "OpenAI",
       "type": "fixed",
       "price_eur_month": 22.5
     },
     {
-      "id": "deepseek-r1",
-      "name": "DeepSeek R1",
-      "provider": "DeepSeek",
-      "type": "reasoning",
-      "input_per_m_usd": 0.55,
-      "output_per_m_usd": 2.19,
-      "cache_input_usd": 0.14
+      "id": "gpt-6-luna",
+      "name": "OpenAI GPT-6 Luna",
+      "provider": "OpenAI",
+      "type": "high-volume",
+      "input_per_m_usd": 0.1,
+      "output_per_m_usd": 0.5,
+      "cache_input_usd": 0.01
     },
     {
-      "id": "gemini-2-flash",
-      "name": "Gemini 2.0 Flash",
-      "provider": "Google",
+      "id": "claude-haiku-5-5",
+      "name": "Anthropic Claude Haiku 5.5",
+      "provider": "Anthropic",
       "type": "fast",
       "input_per_m_usd": 0.1,
-      "output_per_m_usd": 0.4,
-      "cache_input_usd": 0.025
+      "output_per_m_usd": 0.5,
+      "cache_input_usd": 0.01
     },
     {
-      "id": "gpt-4o-mini",
-      "name": "GPT-4o Mini",
-      "provider": "OpenAI",
-      "type": "fast",
+      "id": "gemini-2-5-flash-lite",
+      "name": "Google Gemini 2.5 Flash-Lite",
+      "provider": "Google",
+      "type": "high-volume",
+      "input_per_m_usd": 0.1,
+      "output_per_m_usd": 0.4
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash (Off-Peak)",
+      "provider": "DeepSeek",
+      "type": "open-weight-fast",
       "input_per_m_usd": 0.15,
       "output_per_m_usd": 0.6,
+      "cache_input_usd": 0.003
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro (Off-Peak)",
+      "provider": "DeepSeek",
+      "type": "open-weight-reasoning",
+      "input_per_m_usd": 0.66,
+      "output_per_m_usd": 1.98,
+      "cache_input_usd": 0.022
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Google Gemini 4 Hydrogen",
+      "provider": "Google",
+      "type": "flash",
+      "input_per_m_usd": 1.5,
+      "output_per_m_usd": 7.5,
       "cache_input_usd": 0.075
     },
     {
-      "id": "deepseek-v3",
-      "name": "DeepSeek V3",
-      "provider": "DeepSeek",
-      "type": "chat",
-      "input_per_m_usd": 0.27,
-      "output_per_m_usd": 1.1,
-      "cache_input_usd": 0.07
-    },
-    {
-      "id": "o3-mini",
-      "name": "OpenAI o3-mini",
+      "id": "gpt-6-2-sol",
+      "name": "OpenAI GPT-6.2 Sol",
       "provider": "OpenAI",
-      "type": "reasoning",
-      "input_per_m_usd": 1.1,
-      "output_per_m_usd": 4.4,
-      "cache_input_usd": 0.55
-    },
-    {
-      "id": "claude-3-5-haiku",
-      "name": "Claude 3.5 Haiku",
-      "provider": "Anthropic",
-      "type": "fast",
-      "input_per_m_usd": 0.8,
-      "output_per_m_usd": 4.0,
-      "cache_input_usd": 0.08
-    },
-    {
-      "id": "mistral-large-2",
-      "name": "Mistral Large 2",
-      "provider": "Mistral AI",
-      "type": "frontier-eu",
+      "type": "standard",
       "input_per_m_usd": 2.0,
-      "output_per_m_usd": 6.0
-    },
-    {
-      "id": "gpt-4o",
-      "name": "GPT-4o",
-      "provider": "OpenAI",
-      "type": "multimodal",
-      "input_per_m_usd": 2.5,
       "output_per_m_usd": 10.0,
-      "cache_input_usd": 1.25
+      "cache_input_usd": 0.1
     },
     {
-      "id": "claude-3-7-sonnet",
-      "name": "Claude 3.7 Sonnet",
+      "id": "claude-sonnet-5-5",
+      "name": "Anthropic Claude Sonnet 5.5",
       "provider": "Anthropic",
-      "type": "frontier",
+      "type": "coding-frontier",
+      "input_per_m_usd": 2.0,
+      "output_per_m_usd": 10.0,
+      "cache_input_usd": 0.1
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Google Gemini 4 Neon",
+      "provider": "Google",
+      "type": "multimodal",
       "input_per_m_usd": 3.0,
       "output_per_m_usd": 15.0,
-      "cache_input_usd": 0.3
+      "cache_input_usd": 0.15
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Anthropic Claude Opus 5.5",
+      "provider": "Anthropic",
+      "type": "frontier",
+      "input_per_m_usd": 4.0,
+      "output_per_m_usd": 20.0,
+      "cache_input_usd": 0.2
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Google Gemini 4 Carbon",
+      "provider": "Google",
+      "type": "frontier-reasoning",
+      "input_per_m_usd": 4.0,
+      "output_per_m_usd": 20.0,
+      "cache_input_usd": 0.2
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "name": "OpenAI GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "type": "flagship",
+      "input_per_m_usd": 8.0,
+      "output_per_m_usd": 40.0,
+      "cache_input_usd": 0.4
+    },
+    {
+      "id": "claude-fable-5-2",
+      "name": "Anthropic Claude Fable 5.2",
+      "provider": "Anthropic",
+      "type": "flagship",
+      "input_per_m_usd": 8.0,
+      "output_per_m_usd": 40.0,
+      "cache_input_usd": 0.2
     },
     {
       "id": "ollama-local",
-      "name": "Ollama Local (Llama 3.3)",
+      "name": "Ollama Local (Qwen 3.8-27B / Llama 4)",
       "provider": "Local Hardware",
       "type": "local",
       "software_cost": 0.0,
       "gpu_electricity_kwh_eur": 0.16
     }
   ],
-  "source": "https://everywhereia.com/herramientas/calculadora-coste-ia.html"
+  "tools": [
+    "https://everywhereia.com/herramientas/",
+    "https://everywhereia.com/herramientas/calculadora-coste-ia.html",
+    "https://everywhereia.com/herramientas/generador-llms-txt.html",
+    "https://everywhereia.com/herramientas/calculadora-vram-ia-local.html",
+    "https://everywhereia.com/herramientas/test-ai-act-verifactu.html"
+  ]
 }
